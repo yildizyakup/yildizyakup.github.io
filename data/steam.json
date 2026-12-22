@@ -1,44 +1,44 @@
 {
   "games": [
     {
-      "name": "Loco Motive",
-      "appid": 1709880,
-      "url": "https://steamcommunity.com/app/1709880",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1709880/header.jpg",
-      "hours": 11.9,
-      "last_played": null,
-      "shelf": "img/shelf/game-1709880.jpg",
+      "name": "Core Keeper",
+      "appid": 1621690,
+      "url": "https://store.steampowered.com/app/1621690/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1621690/header.jpg",
+      "hours": 2.0,
+      "last_played": "2026-12-21",
+      "shelf": "img/shelf/game-1621690.jpg",
       "shelf_portrait": true
     },
     {
-      "name": "Dead by Daylight",
-      "appid": 381210,
-      "url": "https://steamcommunity.com/app/381210",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/header.jpg",
-      "hours": 217.0,
-      "last_played": null,
-      "shelf": "img/shelf/game-381210.jpg",
+      "name": "Halls of Torment",
+      "appid": 2218750,
+      "url": "https://store.steampowered.com/app/2218750/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2218750/header.jpg",
+      "hours": 3.9,
+      "last_played": "2026-12-20",
+      "shelf": "img/shelf/game-2218750.jpg",
       "shelf_portrait": true
     },
     {
-      "name": "Deadlock",
-      "appid": 1422450,
-      "url": "https://steamcommunity.com/app/1422450",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/header.jpg",
-      "hours": 4.6,
-      "last_played": null,
-      "shelf": "img/shelf/game-1422450.jpg",
+      "name": "Baldur's Gate 3",
+      "appid": 1086940,
+      "url": "https://store.steampowered.com/app/1086940/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/header.jpg",
+      "hours": 62.0,
+      "last_played": "2026-12-19",
+      "shelf": "img/shelf/game-1086940.jpg",
       "shelf_portrait": true
     },
     {
-      "name": "Probably Stolen",
-      "appid": 4348910,
-      "url": "https://steamcommunity.com/app/4348910",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348910/b34bac92cd37260ecead20b181eda3d0f928a373/capsule_184x69.jpg?t=1795024727",
-      "hours": 1.3,
-      "last_played": null,
-      "shelf": "img/shelf/game-4348910.jpg",
-      "shelf_portrait": false
+      "name": "Halls of Torment Prelude",
+      "appid": 2316660,
+      "url": "https://store.steampowered.com/app/2316660/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2316660/header.jpg",
+      "hours": 0.2,
+      "last_played": "2026-12-17",
+      "shelf": "img/shelf/game-2316660.jpg",
+      "shelf_portrait": true
     }
   ]
 }
