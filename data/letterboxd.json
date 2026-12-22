@@ -2,6 +2,24 @@
   "user": "yakupyildiz",
   "films": [
     {
+      "title": "The Lord of the Rings: The Fellowship of the Ring",
+      "year": "2001",
+      "rating": 5.0,
+      "watched": "2026-12-06",
+      "url": "https://letterboxd.com/yakupyildiz/film/the-lord-of-the-rings-the-fellowship-of-the-ring/",
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/3t/vq/0u/m6/1tX9ZlgVvWjAQhMs1vAfsYpi7VK-0-600-0-900-crop.jpg?v=30bbb824e1",
+      "shelf": "img/shelf/film-the-lord-of-the-rings-the-fellowship-of-the-ring.jpg"
+    },
+    {
+      "title": "Killers of the Flower Moon",
+      "year": "2023",
+      "rating": 4.0,
+      "watched": "2026-12-05",
+      "url": "https://letterboxd.com/yakupyildiz/film/killers-of-the-flower-moon/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/9/8/0/0/9/398009-killers-of-the-flower-moon-0-600-0-900-crop.jpg?v=49b577149d",
+      "shelf": "img/shelf/film-killers-of-the-flower-moon.jpg"
+    },
+    {
       "title": "You Can See Everything",
       "year": "2026",
       "rating": 5.0,
@@ -36,24 +54,6 @@
       "url": "https://letterboxd.com/yakupyildiz/film/resident-evil-2026/",
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/0/2/7/1/7/1302717-untitled-resident-evil-reboot-0-600-0-900-crop.jpg?v=a688bf1bc7",
       "shelf": "img/shelf/film-resident-evil-2026.jpg"
-    },
-    {
-      "title": "Bugonia",
-      "year": "2025",
-      "rating": 3.0,
-      "watched": "2026-09-26",
-      "url": "https://letterboxd.com/yakupyildiz/film/bugonia/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/6/2/5/4/0/0/625400-bugonia-0-600-0-900-crop.jpg?v=4c6649150e",
-      "shelf": "img/shelf/film-bugonia.jpg"
-    },
-    {
-      "title": "End of Watch",
-      "year": "2012",
-      "rating": 4.5,
-      "watched": "2026-09-25",
-      "url": "https://letterboxd.com/yakupyildiz/film/end-of-watch/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/6/3/4/6/2/63462-end-of-watch-0-600-0-900-crop.jpg?v=da5e26db65",
-      "shelf": "img/shelf/film-end-of-watch.jpg"
     }
   ]
 }
