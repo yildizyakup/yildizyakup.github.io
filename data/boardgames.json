@@ -200,6 +200,26 @@
       ],
       "url": "https://boardgamegeek.com/boardgame/420087/flip-7",
       "image": "img/boardgames/bgg-420087.jpg"
+    },
+    {
+      "bgg": 391163,
+      "box": [
+        23,
+        16,
+        5
+      ],
+      "image": "img/boardgames/forest-shuffle.jpg",
+      "name": "Forest Shuffle",
+      "year": 2023,
+      "players": [
+        2,
+        5
+      ],
+      "time": [
+        40,
+        60
+      ],
+      "url": "https://boardgamegeek.com/boardgame/391163/forest-shuffle"
     }
   ]
 }
