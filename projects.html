@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projeler — Yakup Yıldız</title>
+  <meta name="description" content="Yakup Yıldız — kendi projelerim: ip-wallpaper, frame-tv, theme-switch." data-i18n-attr="content:meta.projects">
+  <meta name="theme-color" content="#1d2021">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="user">yakup</span><span class="dim">@</span><span class="host">tokyo</span><span class="dim">:~$</span>
+    </a>
+    <nav>
+      <a href="about.html" data-i18n="nav.about">hakkımda</a>
+      <a href="projects.html" data-i18n="nav.projects" aria-current="page">projeler</a>
+      <a href="places.html" data-i18n="nav.places">yerler</a>
+      <a href="cv.html" data-i18n="nav.cv" data-work>cv</a>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="tr">TR</button><button type="button" data-lang="en">EN</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="isler" class="projects-page">
+      <h2><span class="hash">#</span> <span data-i18n="work.title">projeler</span></h2>
+      <div data-work>
+        <h3 class="sub"><svg><use href="icons.svg#i-eu"/></svg> <span data-i18n="work.eu">SmartUniversal'da, AB projelerinde</span></h3>
+        <ul id="eu-projects" class="work-list"></ul>
+        <p class="more-link"><a href="cv.html"><span data-i18n="work.details">katkılarımın detayı CV'de</span> <svg><use href="icons.svg#i-arrow"/></svg></a></p>
+      </div>
+
+      <h3 class="sub"><svg><use href="icons.svg#i-chip"/></svg> <span data-i18n="work.personal">kendi projelerim</span></h3>
+      <div class="cards">
+        <article class="card">
+          <div class="preview">
+            <img src="img/ip-wallpaper.png" alt="ip-wallpaper" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>ip-wallpaper</h3>
+            <p data-i18n="proj.ipwall">
+              Ağ değiştikçe kendini yeniden çizen Gruvbox masaüstü arka planı:
+              ortada Linux Mint logosu, köşede kullanıcı, makine adı ve IP adresleri.
+              Giriş ekranını da aynı görünüme taşır.
+            </p>
+            <ul class="tags small"><li>Python</li><li>Pillow</li><li>systemd</li><li>LightDM</li></ul>
+            <a class="repo-link" href="https://github.com/yildizyakup/ip-wallpaper" target="_blank" rel="noopener"><svg><use href="icons.svg#i-github"/></svg> yildizyakup/ip-wallpaper</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="preview term">
+            <pre><span class="dim">$</span> python upload.py --show
+<span class="g">✓</span> sunset.jpg <span class="dim" data-i18n="proj.frametv.crop">→ 4K, kırpıldı</span>
+<span class="g">✓</span> portre.jpg <span class="dim" data-i18n="proj.frametv.mat">→ 4K, paspartu</span>
+<span class="o">▶</span> <span data-i18n="proj.frametv.show">Sanat Modu'nda gösteriliyor</span></pre>
+          </div>
+          <div class="body">
+            <h3>frame-tv</h3>
+            <p data-i18n="proj.frametv">
+              Bilgisayardan resim seçip Samsung The Frame TV'de Sanat Modu'nda gösteren
+              masaüstü uygulaması. Resimleri 4K'ya hazırlar: geniş resimleri kırpar,
+              dikey olanları paspartuyla ortalar. Türkçe ve İngilizce arayüz.
+            </p>
+            <ul class="tags small"><li>Python</li><li>Tkinter</li><li>Samsung TV API</li></ul>
+            <a class="repo-link" href="https://github.com/yildizyakup/frame-tv" target="_blank" rel="noopener"><svg><use href="icons.svg#i-github"/></svg> yildizyakup/frame-tv</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="preview term">
+            <pre><span class="dim">$</span> theme-switch
+  <span class="o">● gruvbox</span>     catppuccin
+    tokyonight  everforest
+    carbonfox   osaka
+<span class="g">✓</span> GTK · kitty · VS Code</pre>
+          </div>
+          <div class="body">
+            <h3>theme-switch</h3>
+            <p data-i18n="proj.theme">
+              Tek kısayolla tüm masaüstünün temasını değiştiren araç: Cinnamon, Plank,
+              kitty, Starship ve VS Code aynı anda Gruvbox, Tokyo Night, Everforest
+              ve diğer temalar arasında geçiş yapar.
+            </p>
+            <ul class="tags small"><li>Bash</li><li>Cinnamon</li><li>dotfiles</li></ul>
+            <a class="repo-link" href="https://github.com/yildizyakup/theme-switch" target="_blank" rel="noopener"><svg><use href="icons.svg#i-github"/></svg> yildizyakup/theme-switch</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p class="home-link"><a href="index.html"><span class="dim">←</span> <span data-i18n="footer.home">ana sayfa</span></a></p>
+    <p><span class="dim">©</span> <span class="year">2026</span> Yakup Yıldız. <span data-i18n="footer.rights">Tüm hakları saklıdır.</span></p>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <!-- renders the EU project list once the work section is shown again -->
+  <script type="module" src="content.js"></script>
+</body>
+</html>

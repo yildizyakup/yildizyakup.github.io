@@ -1,0 +1,191 @@
+[
+  {
+    "id": "zevup-envelope",
+    "name": "ZEV-UP · ENVELOPE",
+    "programme": "Horizon Europe · SNS JU",
+    "years": "2024 – 2027",
+    "links": [
+      {
+        "label": "ZEV-UP",
+        "url": "https://cordis.europa.eu/project/id/101138721"
+      },
+      {
+        "label": "ENVELOPE",
+        "url": "https://i-sense.iccs.gr/projects/envelope/"
+      }
+    ],
+    "summary": {
+      "tr": "Düşük maliyetli elektrikli araçlar ve bağlantılı, otonom mobilite için 5G ötesi ağ çözümleri.",
+      "en": "Low-cost electric vehicles and beyond-5G network solutions for connected and automated mobility."
+    },
+    "role": {
+      "tr": [
+        "Teleoperasyon için düşük gecikmeli kamera yayını",
+        "Teleoperasyon konsolu ve HMI",
+        "MQTT ile araç telemetrisi, JWT ile kimlik doğrulama",
+        "Filo yönetimi ve yönetim paneli",
+        "Turkcell'in 5G lansmanında Togg'dan kamera yayını ve telemetri",
+        "Ankara'da saha testleri; bulgular AUS ITS Conference 2025'te sunuldu"
+      ],
+      "en": [
+        "Low-latency camera streaming for teleoperation",
+        "Teleoperation console and HMI",
+        "Vehicle telemetry over MQTT, authentication with JWT",
+        "Fleet management and administration panel",
+        "Camera streaming and telemetry from a Togg car at Turkcell's 5G launch",
+        "Field trials in Ankara; results presented at the AUS ITS Conference 2025"
+      ]
+    },
+    "highlight": {
+      "tr": "5G üzerinden teleoperasyon: düşük gecikmeli kamera yayını, konsol, telemetri, filo yönetimi.",
+      "en": "Teleoperation over 5G: low-latency camera streaming, console, telemetry, fleet management."
+    },
+    "tags": [
+      "5G",
+      "Teleoperation",
+      "GStreamer",
+      "MQTT",
+      "JWT"
+    ]
+  },
+  {
+    "id": "edgeai-mosaic",
+    "name": "EdgeAI · MOSAIC",
+    "programme": "Chips JU",
+    "years": "",
+    "links": [
+      {
+        "label": "EdgeAI",
+        "url": "https://cordis.europa.eu/project/id/101097300"
+      }
+    ],
+    "summary": {
+      "tr": "Gömülü cihazlarda uç (edge) yapay zekâ ile araç algısı.",
+      "en": "Vehicle perception with edge AI on embedded devices."
+    },
+    "role": {
+      "tr": [
+        "Gömülü cihazlarda şerit takibi, nesne tespiti ve görüntü segmentasyonu",
+        "İleri ve yaya çarpışma uyarısı (FCW / PCW): simülasyonda ve araç üstünde",
+        "Algı ve sürüş destek fonksiyonlarını test etmek için CARLA tabanlı simülasyon ortamı"
+      ],
+      "en": [
+        "Lane tracking, object detection and image segmentation on embedded devices",
+        "Forward and pedestrian collision warning (FCW / PCW), in simulation and on the vehicle",
+        "CARLA-based simulation environment for testing perception and driver-assistance functions"
+      ]
+    },
+    "highlight": {
+      "tr": "Gömülü algı: şerit takibi, nesne tespiti, segmentasyon, FCW / PCW, CARLA simülasyonu.",
+      "en": "Embedded perception: lane tracking, object detection, segmentation, FCW / PCW, CARLA simulation."
+    },
+    "tags": [
+      "OpenCV",
+      "Edge AI",
+      "CARLA",
+      "Embedded"
+    ]
+  },
+  {
+    "id": "shasai",
+    "name": "SHASAI",
+    "programme": "Horizon Europe · Cluster 3",
+    "years": "",
+    "summary": {
+      "tr": "Yapay zekâ sistemleri için güvenli donanım ve yazılım (Secure Hardware and Software for AI).",
+      "en": "Secure Hardware and Software for AI systems across their whole lifecycle."
+    },
+    "role": {
+      "tr": [
+        "Mobilite kullanım senaryosu (UC3): tele-operasyonlu kentsel teslimat aracı"
+      ],
+      "en": [
+        "Mobility use case (UC3): a tele-operated urban last-mile delivery vehicle"
+      ]
+    },
+    "tags": [
+      "AI security",
+      "Teleoperation"
+    ],
+    "highlight": {
+      "tr": "Tele-operasyonlu kentsel teslimat aracı kullanım senaryosu.",
+      "en": "A tele-operated urban delivery vehicle use case."
+    },
+    "links": [
+      {
+        "label": "SHASAI",
+        "url": "https://cordis.europa.eu/project/id/101225866"
+      }
+    ]
+  },
+  {
+    "id": "aims50",
+    "name": "AIMS5.0",
+    "programme": "Chips JU",
+    "years": "",
+    "summary": {
+      "tr": "Üretimde yapay zekâ ile sürdürülebilirlik ve Endüstri 5.0.",
+      "en": "AI in manufacturing towards sustainability and Industry 5.0."
+    },
+    "role": {
+      "tr": [
+        "LSTM tabanlı hareket (jest) tanıma ile sezgisel insan–makine etkileşimi",
+        "Endüstriyel ortamlarda durum farkındalığı için YOLO ile nesne tespiti",
+        "ROS2 ortamında gerçek zamanlı 3B çoklu insan tespiti",
+        "Hareketle yönetilen otonom mobil robot (AMR) demosu, MEXT'te"
+      ],
+      "en": [
+        "LSTM-based gesture recognition for intuitive human–machine interaction",
+        "YOLO object detection for situational awareness in industrial environments",
+        "Real-time 3D multi-human detection in ROS2",
+        "Gesture-commanded autonomous mobile robot (AMR) demo at MEXT"
+      ]
+    },
+    "tags": [
+      "LSTM",
+      "YOLO",
+      "ROS2",
+      "Robotics"
+    ],
+    "highlight": {
+      "tr": "Hareket tanıma, ROS2'de 3B insan tespiti; MEXT'te AMR demosu.",
+      "en": "Gesture recognition and 3D human detection in ROS2; AMR demo at MEXT."
+    },
+    "links": []
+  },
+  {
+    "id": "hiconnects",
+    "name": "HiCONNECTS",
+    "programme": "Chips JU",
+    "years": "",
+    "summary": {
+      "tr": "Sürdürülebilir, enerji verimli bulut ve uç (edge) hesaplama platformları.",
+      "en": "Sustainable, energy-efficient cloud and edge computing platforms."
+    },
+    "role": {
+      "tr": [
+        "Giyilebilir cihaz olmadan çalışan hareket tanıma sistemi: YOLO-pose ile iskelet çıkarımı, zamansal evrişimli ağ (TCN) ile sınıflandırma",
+        "Hareketle yönetilen AMR takibi: takip et, dur, operatöre ortalan",
+        "Birden fazla kişi varken komutu robota en yakın kişiden alan operatör seçimi ve 3B takip",
+        "Bluepath fabrika ortamında canlı demo"
+      ],
+      "en": [
+        "Wearable-free gesture recognition: skeletons from YOLO-pose, classified by a temporal convolutional network (TCN)",
+        "Gesture-commanded AMR following: follow, stop, re-centre on the operator",
+        "Operator selection and 3D tracking, taking commands from the person nearest the robot",
+        "Live demo in the Bluepath factory environment"
+      ]
+    },
+    "highlight": {
+      "tr": "İnsanı takip eden, el kol hareketleriyle yönetilen robot; Bluepath fabrikasında demo.",
+      "en": "A robot that follows you and takes gesture commands; demo at the Bluepath factory."
+    },
+    "tags": [
+      "YOLO-pose",
+      "TCN",
+      "RGB-D",
+      "AMR"
+    ],
+    "links": []
+  }
+]

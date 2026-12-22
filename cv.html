@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yakup Yıldız — Computer Vision Engineer</title>
+  <meta name="description" content="Yakup Yıldız — computer vision engineer: AB Ar-Ge projelerinde algı, teleoperasyon ve insan–robot etkileşimi. Deneyim, eğitim ve yetenekler." data-i18n-attr="content:meta.cv">
+  <meta name="theme-color" content="#1d2021">
+  <link rel="canonical" href="https://yildizyakup.github.io/cv.html">
+  <!-- Link previews (LinkedIn, X, messaging apps) read these without running JS -->
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://yildizyakup.github.io/cv.html">
+  <meta property="og:title" content="Yakup Yıldız — Computer Vision Engineer">
+  <meta property="og:description" content="Perception, teleoperation and human–robot interaction for EU R&amp;D projects at SmartUniversal. Experience, projects and CV.">
+  <meta property="og:image" content="https://yildizyakup.github.io/img/og-cv.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="cv.html">
+      <span class="user">yakup</span><span class="dim">@</span><span class="host">cv</span><span class="dim">:~$</span>
+    </a>
+    <nav>
+      <a href="index.html"><span data-i18n="pro.personal">kişisel site</span> ↗</a>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="tr">TR</button><button type="button" data-lang="en">EN</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="cv-page">
+    <section class="pro-hero">
+      <div class="avatar">
+        <img src="img/avatar.jpg" alt="Yakup Yıldız" onerror="this.remove()">
+        <span>YY</span>
+      </div>
+      <div>
+        <h1>Yakup Yıldız</h1>
+        <p class="role"><span id="cv-title">Computer Vision Engineer</span> · SmartUniversal · <span data-i18n="pro.city">İstanbul</span></p>
+        <p id="cv-summary" class="lead"></p>
+        <div class="actions print-hide">
+          <a class="button primary" href="https://www.linkedin.com/in/yildizyakup/" target="_blank" rel="noopener"><svg><use href="icons.svg#i-linkedin"/></svg> LinkedIn</a>
+          <a class="button" href="https://github.com/yildizyakup" target="_blank" rel="noopener"><svg><use href="icons.svg#i-github"/></svg> GitHub</a>
+          <a class="button" href="mailto:yildizyyakup@gmail.com"><svg><use href="icons.svg#i-mail"/></svg> <span data-i18n="pro.email">E-posta</span></a>
+          <a class="button" id="cv-download" href="cv/yakup-yildiz-cv-tr.pdf" download><svg><use href="icons.svg#i-download"/></svg> <span data-i18n="cv.download">CV indir (PDF)</span></a>
+        </div>
+        <p class="cv-contact print-only">
+          <span>yildizyyakup@gmail.com</span>
+          <span>linkedin.com/in/yildizyakup</span>
+          <span>github.com/yildizyakup</span>
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="hash">#</span> <span data-i18n="eu.title">AB projeleri</span></h2>
+      <p class="section-intro" data-i18n="eu.intro">Görev aldığım Avrupa Ar-Ge projeleri ve bu projelerdeki katkılarım.</p>
+      <div id="pro-projects" class="eu-grid"></div>
+    </section>
+
+    <section>
+      <h2><span class="hash">#</span> <span data-i18n="cv.experience">deneyim</span></h2>
+      <div id="cv-experience" class="timeline"></div>
+    </section>
+
+    <section>
+      <h2><span class="hash">#</span> <span data-i18n="cv.education">eğitim</span></h2>
+      <div id="cv-education" class="timeline"></div>
+    </section>
+
+    <section>
+      <h2><span class="hash">#</span> <span data-i18n="cv.skills">yetenekler</span></h2>
+      <dl id="cv-skills" class="skills"></dl>
+    </section>
+
+    <section>
+      <h2><span class="hash">#</span> <span data-i18n="cv.talks">sunumlar &amp; yayınlar</span></h2>
+      <ul id="cv-talks" class="talks"></ul>
+    </section>
+
+    <p class="cv-updated"><span data-i18n="cv.updated">son güncelleme</span>: <span id="cv-updated"></span></p>
+  </main>
+
+  <footer>
+    <p class="home-link"><a href="index.html"><span data-i18n="pro.personal">kişisel site</span> ↗</a></p>
+    <p><span class="dim">©</span> <span class="year">2026</span> Yakup Yıldız. <span data-i18n="footer.rights">Tüm hakları saklıdır.</span></p>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script type="module" src="content.js"></script>
+</body>
+</html>

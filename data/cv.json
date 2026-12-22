@@ -1,0 +1,356 @@
+{
+  "updated": "2026-10",
+  "title": {
+    "tr": "Computer Vision Engineer",
+    "en": "Computer Vision Engineer"
+  },
+  "summary": {
+    "tr": "Gömülü sistemlerde gerçek zamanlı görüntü işleme ve edge AI üzerine çalışan elektronik mühendisi. SmartUniversal'da Horizon Europe ve Chips JU projelerinde algı, teleoperasyon ve insan–robot etkileşimi sistemleri geliştiriyorum: modelden sahadaki araca kadar.",
+    "en": "Electronics engineer working on real-time computer vision and edge AI for embedded systems. At SmartUniversal I build perception, teleoperation and human–robot interaction systems for Horizon Europe and Chips JU projects, from the model all the way to the vehicle in the field."
+  },
+  "experience": [
+    {
+      "role": {
+        "tr": "Computer Vision Engineer",
+        "en": "Computer Vision Engineer"
+      },
+      "org": "SmartUniversal",
+      "place": "İstanbul",
+      "start": "2023-01",
+      "end": null,
+      "projects": [
+        {
+          "name": "ZEV-UP · ENVELOPE",
+          "bullets": {
+            "tr": [
+              "Teleoperasyon için düşük gecikmeli kamera yayını",
+              "Teleoperasyon konsolu ve HMI",
+              "MQTT ile araç telemetrisi, JWT ile kimlik doğrulama",
+              "Filo yönetimi ve yönetim paneli",
+              "Turkcell'in 5G lansmanında Togg'dan kamera yayını ve telemetri",
+              "Ankara'da saha testleri; bulgular AUS ITS Conference 2025'te sunuldu",
+              "Gerçek zamanlı kamera yayınlarını gösteren ve yöneten Qt arayüzü"
+            ],
+            "en": [
+              "Low-latency camera streaming for teleoperation",
+              "Teleoperation console and HMI",
+              "Vehicle telemetry over MQTT, authentication with JWT",
+              "Fleet management and administration panel",
+              "Camera streaming and telemetry from a Togg car at Turkcell's 5G launch",
+              "Field trials in Ankara; results presented at the AUS ITS Conference 2025",
+              "Qt-based GUI to display and manage real-time camera streams"
+            ]
+          },
+          "tools": [
+            "Python",
+            "GStreamer",
+            "FFmpeg",
+            "Qt",
+            "MQTT",
+            "JWT"
+          ],
+          "pdf_bullets": {
+            "tr": [
+              "Uzaktan sürülen teslimat araçları için düşük gecikmeli kamera yayını, teleoperasyon konsolu ve HMI",
+              "MQTT ile araç telemetrisi, JWT kimlik doğrulama, filo yönetimi ve yönetim paneli",
+              "Turkcell'in 5G lansmanında Togg'dan kamera yayını ve telemetri; Ankara saha testleri, AUS ITS 2025 sunumu"
+            ],
+            "en": [
+              "Low-latency camera streaming, teleoperation console and HMI for remotely driven delivery vehicles",
+              "Vehicle telemetry over MQTT, JWT authentication, fleet management and administration panel",
+              "Camera streaming and telemetry from a Togg car at Turkcell's 5G launch; Ankara field trials, AUS ITS 2025 talk"
+            ]
+          }
+        },
+        {
+          "name": "EdgeAI · MOSAIC",
+          "bullets": {
+            "tr": [
+              "Gömülü cihazlarda şerit takibi, nesne tespiti ve görüntü segmentasyonu",
+              "İleri ve yaya çarpışma uyarısı (FCW / PCW): simülasyonda ve araç üstünde",
+              "Algı ve sürüş destek fonksiyonlarını test etmek için CARLA tabanlı simülasyon ortamı"
+            ],
+            "en": [
+              "Lane tracking, object detection and image segmentation on embedded devices",
+              "Forward and pedestrian collision warning (FCW / PCW), in simulation and on the vehicle",
+              "CARLA-based simulation environment for testing perception and driver-assistance functions"
+            ]
+          },
+          "tools": [
+            "Python",
+            "OpenCV",
+            "CARLA"
+          ]
+        },
+        {
+          "name": "SHASAI",
+          "bullets": {
+            "tr": [
+              "Mobilite kullanım senaryosu (UC3): tele-operasyonlu kentsel teslimat aracı"
+            ],
+            "en": [
+              "Mobility use case (UC3): a tele-operated urban last-mile delivery vehicle"
+            ]
+          },
+          "tools": []
+        },
+        {
+          "name": "AIMS5.0",
+          "bullets": {
+            "tr": [
+              "LSTM tabanlı hareket tanıma ile sezgisel insan–makine etkileşimi",
+              "Endüstriyel ortamlarda durum farkındalığı için YOLO ile nesne tespiti",
+              "ROS2 ortamında gerçek zamanlı 3B çoklu insan tespiti",
+              "Hareketle yönetilen otonom mobil robot (AMR) demosu, MEXT'te"
+            ],
+            "en": [
+              "LSTM-based gesture recognition for intuitive human–machine interaction",
+              "YOLO-based object detection for situational awareness in industrial environments",
+              "Real-time 3D multi-human detection in ROS2",
+              "Gesture-commanded autonomous mobile robot (AMR) demo at MEXT"
+            ]
+          },
+          "tools": [
+            "Python",
+            "C++",
+            "ROS2",
+            "YOLO"
+          ],
+          "pdf_bullets": {
+            "tr": [
+              "Endüstriyel insan–makine etkileşimi için LSTM tabanlı hareket tanıma ve YOLO ile nesne tespiti",
+              "ROS2 ortamında gerçek zamanlı 3B çoklu insan tespiti",
+              "Hareketle yönetilen otonom mobil robot (AMR) demosu, MEXT'te"
+            ],
+            "en": [
+              "LSTM-based gesture recognition and YOLO object detection for industrial human–machine interaction",
+              "Real-time 3D multi-human detection in ROS2",
+              "Gesture-commanded autonomous mobile robot (AMR) demo at MEXT"
+            ]
+          }
+        },
+        {
+          "name": "HiCONNECTS",
+          "bullets": {
+            "tr": [
+              "YOLO-pose ve zamansal evrişimli ağ (TCN) ile giyilebilir cihaz gerektirmeyen hareket tanıma",
+              "Hareketle yönetilen AMR takibi; birden fazla kişi arasında robota en yakın operatörü seçme",
+              "RGB-D derinlik verisiyle kişilerin 3B konumu ve kalıcı kimlikle takibi",
+              "Bluepath fabrika ortamında canlı demo"
+            ],
+            "en": [
+              "Wearable-free gesture recognition with YOLO-pose and a temporal convolutional network (TCN)",
+              "Gesture-commanded AMR following, picking the operator nearest the robot among several people",
+              "3D positions and persistent identities for people from RGB-D depth data",
+              "Live demo in the Bluepath factory environment"
+            ]
+          },
+          "tools": [
+            "Python",
+            "YOLO-pose",
+            "TCN",
+            "RGB-D"
+          ],
+          "pdf_bullets": {
+            "tr": [
+              "YOLO-pose ve zamansal evrişimli ağ (TCN) ile giyilebilir cihaz gerektirmeyen hareket tanıma",
+              "Hareketle yönetilen AMR takibi; RGB-D ile 3B takip ve robota en yakın operatörü seçme",
+              "Bluepath fabrika ortamında canlı demo"
+            ],
+            "en": [
+              "Wearable-free gesture recognition with YOLO-pose and a temporal convolutional network (TCN)",
+              "Gesture-commanded AMR following with RGB-D 3D tracking, picking the operator nearest the robot",
+              "Live demo in the Bluepath factory environment"
+            ]
+          }
+        },
+        {
+          "name": "TÜBİTAK 1711 · Low-cost air quality sensors",
+          "bullets": {
+            "tr": [
+              "Sensörler ile veritabanı arasında MQTT haberleşmesi",
+              "Veritabanı ve sistem mimarisinin tasarımı",
+              "Düşük maliyetli sensör verisinin referans istasyonlara göre kalibrasyonu",
+              "Optimum sensör yerleşimi için yapay zekâ tabanlı optimizasyon modeli"
+            ],
+            "en": [
+              "MQTT communication between sensors and the database",
+              "Designed the database and system architecture",
+              "Calibrated low-cost sensor data against reference stations",
+              "AI-based optimisation model for optimal sensor placement"
+            ]
+          },
+          "tools": [
+            "Python",
+            "SQL",
+            "MySQL",
+            "Node-RED"
+          ],
+          "pdf_bullets": {
+            "tr": [
+              "Düşük maliyetli sensör ağı için MQTT haberleşmesi, veritabanı ve sistem mimarisi",
+              "Sensör verisinin referans istasyonlara göre kalibrasyonu",
+              "Optimum sensör yerleşimi için yapay zekâ tabanlı optimizasyon modeli"
+            ],
+            "en": [
+              "MQTT communication, database and system architecture for a low-cost sensor network",
+              "Calibrated sensor data against reference stations",
+              "AI-based optimisation model for optimal sensor placement"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "role": {
+        "tr": "Gömülü Yazılım Mühendisi Stajyeri",
+        "en": "Embedded Software Engineer Intern"
+      },
+      "org": "PROFEN",
+      "place": "İstanbul",
+      "start": "2022-06",
+      "end": "2022-07",
+      "projects": [
+        {
+          "name": "",
+          "bullets": {
+            "tr": [
+              "Gömülü yazılım geliştirme, firmware programlama ve donanım–yazılım entegrasyonu"
+            ],
+            "en": [
+              "Embedded software development, firmware programming and hardware–software integration"
+            ]
+          },
+          "tools": []
+        }
+      ]
+    },
+    {
+      "role": {
+        "tr": "Test Mühendisi Stajyeri",
+        "en": "Test Engineer Intern"
+      },
+      "org": "Türk Standardları Enstitüsü",
+      "place": "İstanbul",
+      "start": "2021-06",
+      "end": "2021-07",
+      "projects": [
+        {
+          "name": "",
+          "bullets": {
+            "tr": [
+              "Kalite güvence testleri ve standartlara uygunluk doğrulaması"
+            ],
+            "en": [
+              "Quality assurance testing and standards compliance verification"
+            ]
+          },
+          "tools": []
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": {
+        "tr": "Yüksek Lisans, Elektronik Mühendisliği",
+        "en": "MSc, Electronics Engineering"
+      },
+      "school": "Gebze Teknik Üniversitesi",
+      "start": "2022-08",
+      "end": "2025-09",
+      "notes": {
+        "tr": "Sinyal ve görüntü işleme, örüntü tanıma, sinyal işleme için makine öğrenmesi, LIDAR veri işleme, derin öğrenme",
+        "en": "Signal and image processing, pattern recognition, machine learning for signal processing, LIDAR data processing, deep learning"
+      }
+    },
+    {
+      "degree": {
+        "tr": "Lisans, Elektronik Mühendisliği",
+        "en": "BSc, Electronics Engineering"
+      },
+      "school": "Gebze Teknik Üniversitesi",
+      "start": "2017-08",
+      "end": "2022-08",
+      "notes": {
+        "tr": "",
+        "en": ""
+      }
+    }
+  ],
+  "skills": [
+    {
+      "group": {
+        "tr": "Görüntü işleme & yapay zekâ",
+        "en": "Computer vision & AI"
+      },
+      "items": [
+        "PyTorch",
+        "TensorFlow",
+        "Keras",
+        "OpenCV",
+        "YOLO",
+        "scikit-learn",
+        "NumPy",
+        "Pandas"
+      ]
+    },
+    {
+      "group": {
+        "tr": "Diller",
+        "en": "Languages"
+      },
+      "items": [
+        "Python",
+        "C++",
+        "C",
+        "SQL",
+        "JavaScript"
+      ]
+    },
+    {
+      "group": {
+        "tr": "Robotik & akış",
+        "en": "Robotics & streaming"
+      },
+      "items": [
+        "ROS1 / ROS2",
+        "GStreamer",
+        "FFmpeg",
+        "Qt",
+        "MQTT",
+        "Node-RED",
+        "CARLA"
+      ]
+    },
+    {
+      "group": {
+        "tr": "Gömülü & altyapı",
+        "en": "Embedded & infrastructure"
+      },
+      "items": [
+        "Firmware",
+        "CAN",
+        "5G",
+        "Linux",
+        "MySQL",
+        "PostgreSQL",
+        "Git"
+      ]
+    }
+  ],
+  "talks": [
+    {
+      "title": "AUS ITS Conference",
+      "date": "2025"
+    },
+    {
+      "title": "Smart Healthy Environments World Conference",
+      "date": "2025-05"
+    },
+    {
+      "title": "Wavelength",
+      "date": "2022-01"
+    }
+  ]
+}

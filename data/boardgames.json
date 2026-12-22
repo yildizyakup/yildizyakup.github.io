@@ -1,0 +1,205 @@
+{
+  "games": [
+    {
+      "bgg": 13,
+      "box": [
+        29.6,
+        29.6,
+        7.4
+      ],
+      "name": "Catan",
+      "year": 1995,
+      "players": [
+        3,
+        4
+      ],
+      "time": [
+        60,
+        120
+      ],
+      "url": "https://boardgamegeek.com/boardgame/13/catan",
+      "image": "img/boardgames/bgg-13.jpg"
+    },
+    {
+      "bgg": 148228,
+      "box": [
+        26.7,
+        26.7,
+        6.9
+      ],
+      "name": "Splendor",
+      "year": 2014,
+      "players": [
+        2,
+        4
+      ],
+      "time": [
+        30,
+        30
+      ],
+      "url": "https://boardgamegeek.com/boardgame/148228/splendor",
+      "image": "img/boardgames/bgg-148228.jpg"
+    },
+    {
+      "bgg": 822,
+      "box": [
+        25.4,
+        25.4,
+        6.5
+      ],
+      "name": "Carcassonne",
+      "year": 2000,
+      "players": [
+        2,
+        5
+      ],
+      "time": [
+        30,
+        45
+      ],
+      "url": "https://boardgamegeek.com/boardgame/822/carcassonne",
+      "image": "img/boardgames/bgg-822.jpg"
+    },
+    {
+      "bgg": 188834,
+      "box": [
+        26.5,
+        19,
+        7.5
+      ],
+      "name": "Secret Hitler",
+      "year": 2016,
+      "players": [
+        5,
+        10
+      ],
+      "time": [
+        45,
+        45
+      ],
+      "url": "https://boardgamegeek.com/boardgame/188834/secret-hitler",
+      "image": "img/boardgames/bgg-188834.jpg"
+    },
+    {
+      "bgg": 234190,
+      "box": [
+        23,
+        15,
+        6
+      ],
+      "name": "Unstable Unicorns",
+      "year": 2017,
+      "players": [
+        2,
+        8
+      ],
+      "time": [
+        30,
+        60
+      ],
+      "url": "https://boardgamegeek.com/boardgame/234190/unstable-unicorns",
+      "image": "img/boardgames/bgg-234190.jpg"
+    },
+    {
+      "bgg": 178900,
+      "box": [
+        22.5,
+        14.5,
+        6
+      ],
+      "name": "Codenames",
+      "year": 2015,
+      "players": [
+        2,
+        8
+      ],
+      "time": [
+        15,
+        15
+      ],
+      "url": "https://boardgamegeek.com/boardgame/178900/codenames",
+      "image": "img/boardgames/bgg-178900.jpg"
+    },
+    {
+      "bgg": 131357,
+      "name": "Entrika Plus",
+      "note": "NeoTroy",
+      "year": null,
+      "players": [
+        2,
+        8
+      ],
+      "time": [
+        15,
+        15
+      ],
+      "url": "https://neotroygames.com/urun/entrika-plus/",
+      "image": "img/boardgames/entrika-plus.jpg",
+      "box": [
+        18,
+        13,
+        5
+      ]
+    },
+    {
+      "bgg": 1406,
+      "box": [
+        40,
+        26.5,
+        5
+      ],
+      "name": "Monopoly",
+      "year": 1935,
+      "players": [
+        2,
+        8
+      ],
+      "time": [
+        60,
+        180
+      ],
+      "url": "https://boardgamegeek.com/boardgame/1406/monopoly",
+      "image": "img/boardgames/bgg-1406.jpg"
+    },
+    {
+      "bgg": 143884,
+      "box": [
+        19.5,
+        13.5,
+        6
+      ],
+      "name": "Machi Koro",
+      "year": 2012,
+      "players": [
+        2,
+        4
+      ],
+      "time": [
+        30,
+        30
+      ],
+      "url": "https://boardgamegeek.com/boardgame/143884/machi-koro",
+      "image": "img/boardgames/bgg-143884.jpg"
+    },
+    {
+      "bgg": 420087,
+      "box": [
+        9.5,
+        7,
+        3
+      ],
+      "name": "Flip 7",
+      "year": 2024,
+      "players": [
+        3,
+        18
+      ],
+      "time": [
+        20,
+        20
+      ],
+      "url": "https://boardgamegeek.com/boardgame/420087/flip-7",
+      "image": "img/boardgames/bgg-420087.jpg"
+    }
+  ]
+}

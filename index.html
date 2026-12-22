@@ -1,11 +1,117 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="tr">
 <head>
-    <meta charset="utf-8">
+  <script>document.documentElement.classList.add("js")</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yakup Yıldız</title>
+  <meta name="description" content="Yakup Yıldız — kişisel web sitesi: projelerim, son oynadığım oyunlar, izlediğim filmler, okuduğum kitaplar ve gezdiğim yerler." data-i18n-attr="content:meta.home">
+  <meta name="theme-color" content="#1d2021">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+      }
+    }
+  </script>
 </head>
 <body>
-    <h1>
-        Yakup's Webpage
-    </h1>
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="user">yakup</span><span class="dim">@</span><span class="host">tokyo</span><span class="dim">:~$</span>
+    </a>
+    <nav>
+      <a href="about.html" data-i18n="nav.about">hakkımda</a>
+      <a href="projects.html" data-i18n="nav.projects">projeler</a>
+      <a href="places.html" data-i18n="nav.places">yerler</a>
+      <a href="cv.html" data-i18n="nav.cv" data-work>cv</a>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="tr">TR</button><button type="button" data-lang="en">EN</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top" class="home">
+    <section class="hero hero-personal">
+      <div class="avatar">
+        <img src="img/avatar.jpg" alt="Yakup Yıldız" onerror="this.remove()">
+        <span>YY</span>
+      </div>
+      <div>
+        <h1 data-i18n="hero.hi">Merhaba, ben Yakup.</h1>
+        <p class="role" data-i18n="hero.role" data-work>Computer Vision Engineer · SmartUniversal</p>
+        <p class="intro" data-i18n="hero.intro">Kişisel web siteme hoş geldin! Benimle ilgili bilgilere ve iletişim adreslerime buradan ulaşabilirsin.</p>
+        <p class="intro-links"><a href="about.html"><span data-i18n="hero.aboutlink">hakkımda ve bağlantılarım</span> <svg><use href="icons.svg#i-arrow"/></svg></a></p>
+        <ul class="socials hero-socials">
+          <li><a href="https://www.linkedin.com/in/yildizyakup/" aria-label="LinkedIn" title="LinkedIn"><svg><use href="icons.svg#i-linkedin"/></svg></a></li>
+          <li><a href="https://github.com/yildizyakup" aria-label="GitHub" title="GitHub"><svg><use href="icons.svg#i-github"/></svg></a></li>
+          <li><a href="https://www.instagram.com/yakupyildizyx/" aria-label="Instagram" title="Instagram"><svg><use href="icons.svg#i-instagram"/></svg></a></li>
+          <li><a href="https://x.com/yoatoaot" aria-label="X" title="X"><svg><use href="icons.svg#i-x"/></svg></a></li>
+          <li><a href="https://steamcommunity.com/id/yoatoaot/" aria-label="Steam" title="Steam"><svg><use href="icons.svg#i-steam"/></svg></a></li>
+          <!-- Discord has no public profile URL by username, so the button copies it -->
+          <li><button type="button" data-copy="yoatoaot" aria-label="Discord: yoatoaot" title="Discord: yoatoaot"><svg><use href="icons.svg#i-discord"/></svg></button></li>
+          <li class="goodreads-link" hidden><a href="#" aria-label="Goodreads" title="Goodreads"><svg><use href="icons.svg#i-goodreads"/></svg></a></li>
+          <li class="letterboxd-link" hidden><a href="#" aria-label="Letterboxd" title="Letterboxd"><svg><use href="icons.svg#i-letterboxd"/></svg></a></li>
+          <li><a href="mailto:yildizyyakup@gmail.com" aria-label="E-mail" title="E-mail"><svg><use href="icons.svg#i-mail"/></svg></a></li>
+        </ul>
+        <p class="intro-links" data-work>
+          <a href="cv.html"><span data-i18n="hero.cvlink">CV'm</span> <svg><use href="icons.svg#i-arrow"/></svg></a>
+        </p>
+      </div>
+    </section>
+
+    <section id="son-zamanlarda" class="shelf-loading">
+      <h2><span class="hash">#</span> <span data-i18n="recent.title">son zamanlarda</span></h2>
+      <div id="shelf-stage" class="shelf-stage">
+        <p class="shelf-placeholder" data-i18n="shelf.loading">raf hazırlanıyor…</p>
+        <div id="shelf-panel" class="shelf-panel" hidden aria-live="polite">
+          <h3 class="shelf-title"></h3>
+          <p class="shelf-meta"></p>
+          <a class="button primary shelf-link" target="_blank" rel="noopener"><span></span></a>
+          <button type="button" class="shelf-close" data-i18n="shelf.putback">Rafa koy</button>
+        </div>
+      </div>
+      <p class="shelf-foot">
+        <span class="shelf-hint" data-i18n="shelf.hint">Bir şeyi rafından çekmek için üzerine tıkla.</span>
+        <button type="button" id="shelf-toggle" class="shelf-toggle" hidden><span>Liste olarak göster</span></button>
+      </p>
+      <div class="feeds">
+        <div>
+          <h3 class="sub"><svg><use href="icons.svg#i-steam"/></svg> <span data-i18n="games.title">son oynadıklarım</span></h3>
+          <div id="games" class="games"></div>
+        </div>
+        <div id="letterboxd-block" hidden>
+          <h3 class="sub"><svg><use href="icons.svg#i-letterboxd"/></svg> <span data-i18n="lb.title">son izlediklerim</span></h3>
+          <div id="letterboxd" class="films"></div>
+        </div>
+        <div id="music-block" hidden>
+          <h3 class="sub"><svg><use href="icons.svg#i-music"/></svg> <span data-i18n="music.title">son dinlediklerim</span></h3>
+          <ol id="music" class="tracks"></ol>
+        </div>
+        <div id="goodreads-block" hidden>
+          <h3 class="sub"><svg><use href="icons.svg#i-book"/></svg> <span data-i18n="gr.title">okuduklarım</span></h3>
+          <div id="goodreads" class="posters"></div>
+        </div>
+        <div id="boardgames-block" hidden>
+          <h3 class="sub"><svg><use href="icons.svg#i-dice"/></svg> <span data-i18n="bg.title">kutu oyunlarım</span></h3>
+          <div id="boardgames" class="posters boxes"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p><span class="dim">©</span> <span class="year">2026</span> Yakup Yıldız. <span data-i18n="footer.rights">Tüm hakları saklıdır.</span></p>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script type="module" src="content.js"></script>
+  <script type="module" src="shelf.js"></script>
 </body>
 </html>

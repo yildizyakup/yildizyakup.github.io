@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 — Yakup Yıldız</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="notfound">
+    <p class="prompt"><span class="dim">$</span> cd <span id="path"></span></p>
+    <h1>404</h1>
+    <p>Bu sayfa bulunamadı. · This page doesn't exist.</p>
+    <p><a href="/"><span class="dim">←</span> ana sayfa · home</a></p>
+  </main>
+  <script>document.getElementById("path").textContent = location.pathname + ": no such file or directory";</script>
+</body>
+</html>

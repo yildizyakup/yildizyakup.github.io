@@ -1,0 +1,23 @@
+{
+  "user_id": "205265999",
+  "profile": "https://www.goodreads.com/yakupyildiz",
+  "reading": [
+    {
+      "title": "The Roads to Sata: A 2000-Mile Walk Through Japan",
+      "author": "Alan Booth",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1608646583l/171242._SY475_.jpg",
+      "url": "https://www.goodreads.com/book/show/171242",
+      "rating": null,
+      "shelf": "img/shelf/book-171242.jpg"
+    },
+    {
+      "title": "Yön ve Yol",
+      "author": "Savaş Ş. Barkçin",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1586640083l/53131594._SY475_.jpg",
+      "url": "https://www.goodreads.com/book/show/53131594",
+      "rating": null,
+      "shelf": "img/shelf/book-53131594.jpg"
+    }
+  ],
+  "read": []
+}
