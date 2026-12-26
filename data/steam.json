@@ -1,6 +1,16 @@
 {
   "games": [
     {
+      "name": "Halls of Torment",
+      "appid": 2218750,
+      "url": "https://store.steampowered.com/app/2218750/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2218750/header.jpg",
+      "hours": 3.9,
+      "last_played": "2026-12-26",
+      "shelf": "img/shelf/game-2218750.jpg",
+      "shelf_portrait": true
+    },
+    {
       "name": "Baldur's Gate 3",
       "appid": 1086940,
       "url": "https://store.steampowered.com/app/1086940/",
@@ -18,16 +28,6 @@
       "hours": 2.0,
       "last_played": "2026-12-21",
       "shelf": "img/shelf/game-1621690.jpg",
-      "shelf_portrait": true
-    },
-    {
-      "name": "Halls of Torment",
-      "appid": 2218750,
-      "url": "https://store.steampowered.com/app/2218750/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2218750/header.jpg",
-      "hours": 3.9,
-      "last_played": "2026-12-20",
-      "shelf": "img/shelf/game-2218750.jpg",
       "shelf_portrait": true
     },
     {
