@@ -1,23 +1,23 @@
 {
   "games": [
     {
+      "name": "Core Keeper",
+      "appid": 1621690,
+      "url": "https://store.steampowered.com/app/1621690/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1621690/header.jpg",
+      "hours": 5.9,
+      "last_played": "2026-12-29",
+      "shelf": "img/shelf/game-1621690.jpg",
+      "shelf_portrait": true
+    },
+    {
       "name": "CRUEL",
       "appid": 2689470,
       "url": "https://store.steampowered.com/app/2689470/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2689470/header.jpg",
-      "hours": 0.4,
+      "hours": 0.6,
       "last_played": "2026-12-29",
       "shelf": "img/shelf/game-2689470.jpg",
-      "shelf_portrait": true
-    },
-    {
-      "name": "DOOM",
-      "appid": 379720,
-      "url": "https://store.steampowered.com/app/379720/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/379720/header.jpg",
-      "hours": 0.9,
-      "last_played": "2026-12-28",
-      "shelf": "img/shelf/game-379720.jpg",
       "shelf_portrait": true
     },
     {
@@ -31,13 +31,13 @@
       "shelf_portrait": true
     },
     {
-      "name": "Core Keeper",
-      "appid": 1621690,
-      "url": "https://store.steampowered.com/app/1621690/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1621690/header.jpg",
-      "hours": 4.8,
-      "last_played": "2026-12-27",
-      "shelf": "img/shelf/game-1621690.jpg",
+      "name": "Halls of Torment",
+      "appid": 2218750,
+      "url": "https://store.steampowered.com/app/2218750/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2218750/header.jpg",
+      "hours": 7.7,
+      "last_played": "2026-12-26",
+      "shelf": "img/shelf/game-2218750.jpg",
       "shelf_portrait": true
     }
   ]
