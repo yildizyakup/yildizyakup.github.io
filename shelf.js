@@ -36,6 +36,13 @@ const COLORS = {
   cream: "#e9dcc0", plastic: 0x1b1b1b, strip: 0xd8a657, orange: 0xe78a4e,
 };
 
+// My Nendoroid; stands on the film row, which always has room on the right
+const FIGURE = {
+  kind: "figure", cover: "img/shelf-figures/rengoku.webp", title: "Nendoroid Kyojuro Rengoku", url: "https://www.goodsmile.com/en/product/8301/Nendoroid+Kyojuro+Rengoku",
+  meta: () => "Demon Slayer: Kimetsu no Yaiba  ·  Good Smile Company", link: () => t("shelf.open.gsc"),
+};
+const FIGURE_H = 1.5; // scene units; a little over life size (10 cm) so the face reads
+
 // ---- Small helpers -------------------------------------------------------------
 
 function hash(str) {
@@ -300,6 +307,7 @@ async function init() {
 
   // Items (all covers download in parallel; a slow connection waits for the slowest, not the sum)
   const meshes = [];
+  const figureImage = loadImage(FIGURE.cover);
   const images = new Map(await Promise.all(
     ROWS.flatMap((kind) => items[kind]).map(async (item) => [item, await loadImage(item.cover)])));
   for (const [row, kind] of ROWS.entries()) {
@@ -361,6 +369,10 @@ async function init() {
     }
     // A plant and a bookend keep the book row from looking empty
     if (kind === "book") addPlant(scene, W / 2 - 0.7, shelfFloor(row), 0.1);
+    if (kind === "film") {
+      const img = await figureImage;
+      if (img) meshes.push(addFigure(scene, img, W / 2 - 1.25, shelfFloor(row), 0.25));
+    }
   }
 
   // Veil that dims the shelf while something is pulled out
@@ -468,10 +480,16 @@ async function init() {
   }
 
   const canvas = renderer.domElement;
-  // If the GPU drops the context the canvas goes blank; show the list instead
+  // If the GPU drops the context (driver reset, waking from sleep) the canvas goes blank:
+  // show the list meanwhile, and the shelf again once the context is back
   canvas.addEventListener("webglcontextlost", () => {
     section.classList.remove("shelf-ready");
     toggle.hidden = true;
+  });
+  canvas.addEventListener("webglcontextrestored", () => {
+    section.classList.add("shelf-ready");
+    toggle.hidden = false;
+    dirty = true;
   });
   canvas.addEventListener("pointermove", (ev) => {
     // The camera holds still while something is pulled out: a small box sits close to it
@@ -636,6 +654,29 @@ function boxFrontTexture(title, color, w, t) {
   }
   g.fillText(title, c.width / 2, c.height / 2 + 1);
   return canvasTexture(c);
+}
+
+// A cut-out photo of the figure standing on a clear 3D base, facing the viewer
+function addFigure(scene, img, x, floorY, z) {
+  const h = FIGURE_H, w = h * (img.width / img.height), base = 0.06;
+  const map = canvasTexture(img);
+  const mesh = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshLambertMaterial({ // matte: the photo already has its own highlights
+    map, transparent: true, alphaTest: 0.05, side: THREE.DoubleSide,
+    emissive: 0xffffff, emissiveMap: map, emissiveIntensity: 0.12,
+  }));
+  mesh.castShadow = true;
+  const stand = new THREE.Mesh(new THREE.BoxGeometry(w * 0.85, base, 0.6),
+    new THREE.MeshStandardMaterial({ color: 0xdfe6ea, transparent: true, opacity: 0.3, roughness: 0.15 }));
+  stand.position.y = -h / 2 - base / 2;
+  mesh.add(stand);
+  const rest = { pos: new THREE.Vector3(x, floorY + base + h / 2, z), rot: new THREE.Euler(0, 0, 0, "YXZ") };
+  mesh.position.copy(rest.pos);
+  mesh.userData = {
+    item: FIGURE, rest, faceOut: false, face: { w, h }, coverRot: rest.rot.clone(),
+    target: { pos: rest.pos.clone(), rot: rest.rot.clone(), scale: 1 },
+  };
+  scene.add(mesh);
+  return mesh;
 }
 
 function addPlant(scene, x, floorY, z) {
