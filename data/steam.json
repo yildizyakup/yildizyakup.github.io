@@ -1,6 +1,26 @@
 {
   "games": [
     {
+      "name": "Anger Foot",
+      "appid": 1978590,
+      "url": "https://store.steampowered.com/app/1978590/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1978590/header.jpg",
+      "hours": 1.9,
+      "last_played": "2026-12-31",
+      "shelf": "img/shelf/game-1978590.jpg",
+      "shelf_portrait": true
+    },
+    {
+      "name": "High Hell",
+      "appid": 673000,
+      "url": "https://store.steampowered.com/app/673000/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/673000/header.jpg",
+      "hours": 2.4,
+      "last_played": "2026-12-31",
+      "shelf": "img/shelf/game-673000.jpg",
+      "shelf_portrait": true
+    },
+    {
       "name": "The Drifter",
       "appid": 1170570,
       "url": "https://store.steampowered.com/app/1170570/",
@@ -18,26 +38,6 @@
       "hours": 15.1,
       "last_played": "2026-12-30",
       "shelf": "img/shelf/game-1533420.jpg",
-      "shelf_portrait": true
-    },
-    {
-      "name": "Trepang2",
-      "appid": 1164940,
-      "url": "https://store.steampowered.com/app/1164940/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1164940/header.jpg",
-      "hours": 0.3,
-      "last_played": "2026-12-30",
-      "shelf": "img/shelf/game-1164940.jpg",
-      "shelf_portrait": true
-    },
-    {
-      "name": "Anger Foot",
-      "appid": 1978590,
-      "url": "https://store.steampowered.com/app/1978590/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1978590/header.jpg",
-      "hours": 1.8,
-      "last_played": "2026-12-30",
-      "shelf": "img/shelf/game-1978590.jpg",
       "shelf_portrait": true
     }
   ]
