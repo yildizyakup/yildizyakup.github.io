@@ -1,6 +1,16 @@
 {
   "games": [
     {
+      "name": "Car Park Capital",
+      "appid": 3031880,
+      "url": "https://store.steampowered.com/app/3031880/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3031880/header.jpg",
+      "hours": 6.8,
+      "last_played": "2027-01-01",
+      "shelf": "img/shelf/game-3031880.jpg",
+      "shelf_portrait": true
+    },
+    {
       "name": "Anger Foot",
       "appid": 1978590,
       "url": "https://store.steampowered.com/app/1978590/",
@@ -28,16 +38,6 @@
       "hours": 0.2,
       "last_played": "2026-12-30",
       "shelf": "img/shelf/game-1170570.jpg",
-      "shelf_portrait": true
-    },
-    {
-      "name": "Neon White",
-      "appid": 1533420,
-      "url": "https://store.steampowered.com/app/1533420/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1533420/header.jpg",
-      "hours": 15.1,
-      "last_played": "2026-12-30",
-      "shelf": "img/shelf/game-1533420.jpg",
       "shelf_portrait": true
     }
   ]
